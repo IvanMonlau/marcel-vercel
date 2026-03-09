@@ -1,0 +1,26 @@
+:root {
+  --primary-color: #4E342E; /* Marrón chocolate oscuro */
+  --secondary-color: #7CB342; /* Verde oliva/lima brillante */
+  --secondary-dark: #558B2F; /* Verde oscuro (sombra de botones) */
+  --secondary-light: #AED581; /* Verde claro (lima pálido) */
+  --bg-light: #FAF9F6; /* Beige muy claro/off-white */
+  --bg-white: #FFFFFF; /* Blanco puro */
+  --text-primary: #4E342E;
+  --text-secondary: rgba(78, 52, 46, 0.8);
+  --border-color: #E0E0E0;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-primary);
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Tailwind custom font classes */
+.font-oswald {
+  font-family: 'Oswald', sans-serif;
+}
+
+.font-open-sans {
+  font-family: 'Open Sans', sans-serif;
+}
